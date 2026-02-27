@@ -1,86 +1,175 @@
 {
   "meta": {
-    "title": "Mohamed Lotfy — CV",
-    "description": "Personal CV of Mohamed Lotfy",
-    "themeColor": "#1a1a2e"
+    "title": "Mohamed Hammad — Backend/DevOps Engineer",
+    "description": "Personal CV of Mohamed Hammad — Backend & Platform Engineer based in Vienna"
   },
   "profile": {
-    "name": "Mohamed Lotfy",
-    "title": "Software Engineer",
-    "tagline": "Building scalable systems and clean interfaces.",
-    "email": "hello@mohamedlotfy.dev",
-    "location": "Cairo, Egypt",
+    "name": "Mohamed Hammad",
+    "title": "Backend / DevOps Engineer",
+    "tagline": "Building scalable platforms, cloud-native systems, and reliable backend infrastructure.",
+    "email": "hammad.mohamed1893@gmail.com",
+    "phone": "+43 6645696548",
+    "location": "Vienna, Austria",
     "github": "https://github.com/mohamedlotfy",
     "linkedin": "https://linkedin.com/in/mohamedlotfy",
     "avatar": ""
   },
-  "about": "I'm a software engineer with a passion for building reliable, well-architected systems. I enjoy working across the stack — from designing APIs to crafting clean UIs and setting up robust deployment pipelines.",
+  "about": "Platform and Backend Engineer with 8+ years of experience across fintech, retail, and customs domains. Specialized in Kubernetes-native systems, cloud infrastructure on GCP, and scalable Java/Go backend services. Currently building internal developer platforms and integration infrastructure at REWE Group in Vienna.",
   "skills": [
     {
       "category": "Backend",
-      "items": ["Node.js", "Go", "Python", "REST APIs", "gRPC"]
+      "items": ["Java", "Spring Boot", "Golang", "RESTful API", "Microservices", "PL/SQL", "C#"]
     },
     {
-      "category": "Frontend",
-      "items": ["HTML", "CSS", "JavaScript", "React"]
+      "category": "Infrastructure & DevOps",
+      "items": ["Kubernetes", "Docker", "Helm", "Terraform", "Ansible", "Linux", "K8s Operator Design"]
     },
     {
-      "category": "DevOps & Cloud",
-      "items": ["Docker", "Kubernetes", "GitHub Actions", "Terraform", "AWS"]
+      "category": "Cloud & Observability",
+      "items": ["Google Cloud (GCP)", "Grafana", "Prometheus", "Istio", "Keycloak", "Kafka", "RabbitMQ"]
     },
     {
-      "category": "Databases",
-      "items": ["PostgreSQL", "Redis", "MongoDB"]
+      "category": "Databases & Messaging",
+      "items": ["PostgreSQL", "Oracle", "Kafka", "RabbitMQ"]
+    },
+    {
+      "category": "Architecture & Process",
+      "items": ["arc42", "System Architecture & Design", "SOA & EA", "GDPR Compliance"]
+    },
+    {
+      "category": "Version Control",
+      "items": ["Git", "SVN", "GitHub Actions"]
     }
   ],
   "experience": [
     {
-      "role": "Senior Software Engineer",
-      "company": "Acme Corp",
-      "location": "Remote",
-      "start": "Jan 2022",
+      "role": "Integration Platform Engineer",
+      "company": "REWE Group",
+      "location": "Vienna, Austria",
+      "start": "Nov 2024",
       "end": "Present",
-      "description": "Lead backend development for a high-traffic SaaS platform serving 500k+ users. Architected migration from monolith to microservices, reducing latency by 40%.",
+      "description": "Delivering and maintaining core integration infrastructure as part of an internal developer platform, enabling product teams with self-service capabilities at scale.",
       "highlights": [
-        "Designed and implemented a real-time notification system using WebSockets and Redis Pub/Sub",
-        "Reduced CI/CD pipeline duration from 18 min to 4 min via caching and parallelization",
-        "Mentored 3 junior engineers through code reviews and weekly 1:1s"
-      ]
+        "Delivered production-ready Kafka clusters, RabbitMQ, and SwaggerHub as core integration services",
+        "Developed a custom Kubernetes Operator for CRD management, enhancing product team self-service capabilities",
+        "Integrated Istio service mesh for secure, standardized service-to-service communication with full observability",
+        "Contributed to building a scalable internal developer platform focused on automation and developer experience"
+      ],
+      "technologies": ["Kubernetes", "Golang", "GCP", "Grafana", "Ansible", "Terraform", "Keycloak", "Linux"]
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "REWE International GmbH",
+      "location": "Vienna, Austria",
+      "start": "Nov 2022",
+      "end": "Nov 2024",
+      "description": "Engineered scalable backend solutions improving data distribution across retail shops in Europe, with a strong focus on GDPR compliance and system modernization.",
+      "highlights": [
+        "Led greenfield projects for customer data distribution, enabling impactful campaigns and event tracking",
+        "Ensured GDPR compliance for sensitive data distribution using high-throughput secure archival pipelines",
+        "Migrated legacy PL/SQL services to modern Spring Boot applications running on Kubernetes",
+        "Conducted architecture planning and reviews using Arc42, documenting decisions for clarity and traceability"
+      ],
+      "technologies": ["Kubernetes", "Spring Boot", "Java", "GCP", "PostgreSQL", "Oracle", "Keycloak"]
     },
     {
       "role": "Software Engineer",
-      "company": "Startup XYZ",
-      "location": "Cairo, Egypt",
-      "start": "Jun 2019",
-      "end": "Dec 2021",
-      "description": "Built and maintained core product features for a fintech startup. Owned the payments integration layer from design to production.",
+      "company": "Raiffeisen Bank International",
+      "location": "Vienna, Austria",
+      "start": "Nov 2020",
+      "end": "Oct 2022",
+      "description": "Developed core banking document management systems and led architecture decisions for the corporate lending optimization platform LEON.",
       "highlights": [
-        "Integrated Stripe and PayMob payment gateways with webhook reliability layer",
-        "Developed internal admin dashboard using React and REST APIs",
-        "Wrote comprehensive test suites, bringing coverage from 30% to 85%"
-      ]
+        "Built RESTful APIs over a core banking system for document creation, updates, storage, and virus scanning",
+        "Executed electronic migration of document schemas and their metadata into the core system",
+        "Developed tooling for automated document migration workflows",
+        "Designed the architecture for LEON — a system for facilitating and measuring corporate lending optimization"
+      ],
+      "technologies": ["Spring Boot", "Java", "GCP", "C#", "Kubernetes"]
+    },
+    {
+      "role": "Software Engineer",
+      "company": "MIC Customs Solutions",
+      "location": "Linz, Austria",
+      "start": "Apr 2018",
+      "end": "Nov 2020",
+      "description": "Developed and maintained products for global trade compliance and customs process automation.",
+      "highlights": [
+        "Built and maintained a platform to reduce fees and effort for customs and global trade compliance processes",
+        "Implemented a customized international trade calculation project for BMW Thailand",
+        "Developed a datapool project as a routing aid to Oracle data for faster, more optimal processes",
+        "Implemented Java benchmarks to measure and optimize system performance"
+      ],
+      "technologies": ["Java", "Oracle", "Spring"]
+    },
+    {
+      "role": "Software Developer",
+      "company": "Bluesource GmbH",
+      "location": "Linz, Austria",
+      "start": "Apr 2017",
+      "end": "Apr 2018",
+      "description": "Developed and tested backend services and RESTful APIs for the \"Mobile Pocket\" app — a loyalty card digitization platform.",
+      "highlights": [
+        "Built backend services and RESTful APIs consumed by the Mobile Pocket mobile client",
+        "Developed using the Spring framework with a focus on reliability and API correctness"
+      ],
+      "technologies": ["Java", "Spring", "RESTful API"]
+    },
+    {
+      "role": "Teaching Assistant",
+      "company": "German University Cairo",
+      "location": "Cairo, Egypt",
+      "start": "Apr 2015",
+      "end": "Apr 2015",
+      "description": "Taught Digital System Design to 3rd-year CS students and Introduction to Computer Science to 1st-year business informatics students.",
+      "highlights": [],
+      "technologies": []
+    },
+    {
+      "role": "Windows Team Developer",
+      "company": "Link Development",
+      "location": "Cairo, Egypt",
+      "start": "Apr 2015",
+      "end": "Apr 2015",
+      "description": "Implemented a governmental project to automate a population data survey using C# ASP.NET and XAML forms.",
+      "highlights": [],
+      "technologies": ["C#", "ASP.NET", "XAML"]
     }
   ],
   "education": [
     {
-      "degree": "B.Sc. Computer Science",
-      "institution": "Cairo University",
+      "degree": "M.Sc. Software Engineering",
+      "institution": "Johannes Kepler Universität Linz",
+      "location": "Linz, Austria",
+      "start": "Dec 2016",
+      "end": "Sept 2017",
+      "note": "Thesis: Workflow Optimization & Automation for a quality manual process in SKF Steyr — digitized workflows reducing production line stalls. GPA: 2"
+    },
+    {
+      "degree": "B.Sc. Computer Engineering",
+      "institution": "German University in Cairo",
       "location": "Cairo, Egypt",
-      "start": "2015",
-      "end": "2019",
-      "note": "Graduated with honors"
+      "start": "Jan 2011",
+      "end": "Jun 2016",
+      "note": "GPA: 1.7 (German scale)"
     }
   ],
   "certifications": [
     {
       "name": "Certified Kubernetes Administrator (CKA)",
-      "issuer": "CNCF",
-      "year": "2023"
+      "issuer": "CNCF / Linux Foundation",
+      "year": "2026",
+      "id": "LF-7xchjzn6gt"
     },
     {
-      "name": "AWS Solutions Architect – Associate",
-      "issuer": "Amazon Web Services",
-      "year": "2022"
+      "name": "ISAQB Foundation Level",
+      "issuer": "iSAQB",
+      "year": "2023",
+      "id": "2303-CPSAFL-231208076-EN"
     }
+  ],
+  "languages": [
+    { "name": "English", "level": "Fluent" },
+    { "name": "German", "level": "Fluent" }
   ]
 }
